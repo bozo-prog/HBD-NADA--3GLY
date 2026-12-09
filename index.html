@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d20">
+<title>A Little World For Nada ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Great+Vibes&family=Dancing+Script:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Cairo:wght@400;600;700&display=swap');
+:root{--pink:#ff83c9;--rose:#f5b1d9;--lav:#cbb2ef;--ink:#100a18;--glass:rgba(49,29,57,.58)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#fff0fb;background:radial-gradient(ellipse at 20% 5%,#49234e 0,transparent 34%),radial-gradient(ellipse at 85% 30%,#321b48 0,transparent 35%),linear-gradient(145deg,#100a18,#1c1026 55%,#0d0914);font-family:'Playfair Display',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(1px 1px at 10% 20%,#fff 99%,transparent),radial-gradient(2px 2px at 80% 15%,#ffd9f4 99%,transparent),radial-gradient(1px 1px at 40% 70%,#fff 99%,transparent),radial-gradient(2px 2px at 65% 85%,#e9b9ff 99%,transparent);background-size:180px 180px,230px 230px,150px 150px,270px 270px;z-index:-1}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:16px clamp(18px,5vw,70px);background:rgba(16,9,23,.76);backdrop-filter:blur(14px);border-bottom:1px solid #f58bd52c}
+.brand{font-family:'Great Vibes';font-size:28px;color:var(--rose);text-decoration:none}.links{display:flex;gap:24px}.links a{color:#f4cde7;text-decoration:none;font-size:13px}.links a:hover{color:white}
+section{padding:75px 7vw;position:relative}.hero{min-height:min(760px,calc(100svh - 65px));display:grid;grid-template-columns:1fr;place-items:center;gap:0;padding:60px 7vw;background:linear-gradient(90deg,rgba(14,8,20,.1),rgba(14,8,20,.25)),radial-gradient(ellipse at 80% 50%,#76365c55,transparent 50%)}
+.hero-art{height:430px;border-radius:48% 48% 22px 22px;position:relative;display:grid;place-items:center;background:linear-gradient(145deg,#70405f,#281b38 60%,#130d1e);border:1px solid #f8a7db55;box-shadow:0 20px 80px #0008;overflow:hidden}
+.hero-art:before{content:"";position:absolute;inset:12px;border:1px solid #f9c2e54c;border-radius:48% 48% 16px 16px}
+.moon{position:absolute;right:12%;top:12%;width:75px;height:75px;border-radius:50%;background:#ffe6f2;box-shadow:0 0 45px #ffb8e5;opacity:.9}
+.flower{font-size:100px;filter:drop-shadow(0 10px 18px #16091c);z-index:1}.bear{position:absolute;bottom:22px;font-size:105px;filter:drop-shadow(0 8px 10px #0008)}
+.art-note{position:absolute;bottom:35px;left:7%;z-index:2;background:#f5d7e6;color:#49223d;padding:10px 18px;transform:rotate(-8deg);font:italic 15px 'Great Vibes';box-shadow:0 8px 18px #0006}
+.kicker{color:var(--lav);letter-spacing:3px;text-transform:uppercase;font:600 11px Cairo,sans-serif}.script{font-family:'Great Vibes',cursive;color:var(--pink);font-weight:400}
+h1{font-size:clamp(48px,7vw,88px);line-height:1.12;margin:16px 0;color:#ffd2ed;text-shadow:0 0 24px #ff7acb66}.hero-copy h1.script{font-family:'Playfair Display',serif;font-weight:600;letter-spacing:-1.5px;font-size:clamp(43px,6.2vw,76px);line-height:1.12}.hero-art{display:none}.hero-copy{width:100%;text-align:center}.birthday-greeting{margin:0 auto;min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}.birthday-greeting .arabic{font:700 clamp(29px,4vw,43px) Amiri,serif;color:#ffe1f1;text-shadow:0 3px 18px #ff83c966}.birthday-greeting .english{font:600 clamp(34px,5.2vw,62px) 'Playfair Display',serif;letter-spacing:.4px;color:#ff9bd4;text-shadow:0 0 24px #ff7acb88}.birthday-greeting .hearts{font-size:clamp(27px,3.4vw,39px);letter-spacing:5px}.birthday-greeting .date{font:700 clamp(19px,2.4vw,25px) Amiri,serif;color:#f3cde5;margin-top:7px;letter-spacing:.3px}.hero p{font-size:19px;line-height:1.8;color:#e7cde3;font-style:italic;max-width:520px}
+.brush{display:inline-block;margin-top:18px;padding:12px 28px;background:linear-gradient(100deg,#d85ba8,#f6a5d2);color:#271125;border-radius:5px 28px 8px 28px;font:italic 600 20px 'Playfair Display';transform:rotate(-2deg);box-shadow:0 8px 25px #ed6db844}
+.count{margin:0 7vw;padding:22px 28px;border:1px solid #ed9bd955;background:var(--glass);border-radius:28px;display:flex;justify-content:space-around;align-items:center;gap:15px;flex-wrap:wrap;backdrop-filter:blur(12px);box-shadow:0 12px 35px #0004}
+.count-label{color:#f6b9de;font:italic 20px 'Great Vibes'}.unit{text-align:center;min-width:65px}.unit b{display:block;color:#ffc8e8;font-size:32px}.unit small{color:#d8b7d5}
+.section-title{text-align:center;margin:0 0 12px;font:48px 'Great Vibes';color:var(--pink)}.sub{text-align:center;color:#d7c1d9;margin:0 auto 35px;max-width:620px;line-height:1.8}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;max-width:1050px;margin:auto}
+.polaroid{background:#f1d9e7;color:#29192b;padding:12px 12px 20px;transform:rotate(var(--r));box-shadow:0 14px 35px #0007;transition:.3s}.polaroid:hover{transform:rotate(0) translateY(-8px)}.photo{height:230px;background:linear-gradient(145deg,#67476d,#251a37);display:grid;place-items:center;overflow:hidden;color:#f5c9e7;text-align:center;font:14px Cairo}.photo img{width:100%;height:100%;object-fit:cover}.polaroid p{text-align:center;margin:14px 0 0;font:italic 20px 'Great Vibes'}
+.messages{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:auto}.message{padding:28px 22px;border:1px solid #ed9bd944;border-radius:24px;background:linear-gradient(145deg,#4a2a505e,#24152f99);text-align:center;box-shadow:0 15px 35px #0003}.message .ico{font-size:27px;color:var(--pink)}.message p{font:18px/1.8 Amiri,serif;color:#f4dced;margin-bottom:0}.message .en{font:italic 17px/1.7 'Playfair Display';color:#f1c6e2}
+.final{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px}.letter{background:#f0d7e5;color:#352034;padding:35px 30px;transform:rotate(-2deg);box-shadow:0 20px 40px #0006;font:italic 19px/1.9 'Playfair Display';position:relative}.letter:before{content:"♡";position:absolute;top:-25px;left:45%;font-size:35px;color:#ff8acb}
+.final-copy{text-align:center}.final-copy h2{font:clamp(42px,6vw,68px) 'Great Vibes';color:var(--pink)}.final-copy p{color:#e7d1e6;line-height:1.9}
+button{border:0;border-radius:30px;padding:15px 28px;background:linear-gradient(100deg,#d957a6,#ffb2d8);color:#271126;font:600 16px Cairo;cursor:pointer;box-shadow:0 8px 25px #ef6ab655;transition:.2s}button:hover{transform:translateY(-3px);box-shadow:0 12px 30px #ef6ab677}
+footer{text-align:center;padding:35px;color:#bda2c1;font:14px Cairo}
+.modal{position:fixed;inset:0;background:#09060deF;z-index:20;display:none;place-items:center;padding:22px}.modal.show{display:grid}.modal-card{max-width:620px;width:100%;padding:45px 32px;text-align:center;border:1px solid #f49bdc77;border-radius:28px;background:radial-gradient(ellipse at top,#65345f,#1b1027 65%);box-shadow:0 0 80px #e66bb633;position:relative}.modal-card h2{font:52px 'Great Vibes';color:#ff9bd4}.modal-card p{font:21px/2 Amiri;color:#f8e5f2}.modal-card .nada-name{display:inline-block;margin-top:7px;font:700 clamp(29px,5vw,43px)/1.35 'Dancing Script',cursive;color:#ff9bd4;text-shadow:0 0 20px #ff7acb88;direction:ltr}.modal-card .bozo-signature{display:block;margin:18px auto 0;font:600 38px/1.2 'Dancing Script',cursive;color:#ffd0eb;letter-spacing:1px;text-shadow:0 0 18px #ff83c977}.close{position:absolute;right:18px;top:12px;background:transparent;color:#fff;font-size:24px;padding:5px;box-shadow:none}
+@media(max-width:760px){.hero{min-height:calc(100svh - 58px);padding:28px 6vw}.birthday-greeting{min-height:calc(100svh - 120px);gap:13px}.links{gap:12px}.links a{font-size:11px}.brand{font-size:23px}.hero{grid-template-columns:1fr;padding-top:28px;min-height:calc(100svh - 58px)}.hero-art{display:none}.hero-copy{text-align:center}.hero p{margin:0 auto}.count{margin:0 4vw;padding:18px 10px}.count-label{width:100%;text-align:center}.gallery,.messages{grid-template-columns:1fr;max-width:390px}.polaroid{max-width:330px;margin:auto;width:100%}.photo{height:250px}.final{grid-template-columns:1fr}.letter{order:2}.final-copy{order:1}section{padding:60px 6vw}.section-title{font-size:42px}}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="#">♡ A Little World For Nada ♡</a><div class="links"><a href="#home">Home</a><a href="#memories">Memories</a><a href="#messages">Messages</a><a href="#surprise">Surprise</a></div></nav>
+<section class="hero" id="home">
+ <div class="hero-art"><div class="moon"></div><div class="flower">💐</div><div class="bear">🧸</div><div class="art-note">For My fav nada ♡</div></div>
+ <div class="hero-copy"><div class="kicker">A little something, made just for you</div><div class="birthday-greeting"><span class="arabic">كل سنة وإنتِ طيبة يا</span><span class="english">My fav nada for ever</span><span class="hearts">😍😍😍😍😍</span><span class="date">18 December ... يوم ميلاد القمر</span></div></div>
+</section>
+<div class="count"><div class="count-label">Your special day is here… ♡</div><div class="unit"><b>18</b><small>December</small></div><div class="unit"><b>♡</b><small>Your day</small></div><div class="unit"><b>∞</b><small>Wishes</small></div></div>
+<section id="memories"><h2 class="section-title">Little moments, beautiful memories ♡</h2><p class="sub">A few little spaces for moments worth keeping. الصور دي أماكن مخصصة لصورك الحقيقية.</p>
+ <div class="gallery">
+  <div class="polaroid" style="--r:-4deg"><div class="photo"><span>📷<br>ضيفي الصورة الأولى هنا</span></div><p>A lovely moment ♡</p></div>
+  <div class="polaroid" style="--r:3deg"><div class="photo"><span>🌷<br>ضيفي الصورة التانية هنا</span></div><p>Simply unforgettable</p></div>
+  <div class="polaroid" style="--r:-2deg"><div class="photo"><span>✨<br>ضيفي الصورة التالتة هنا</span></div><p>Always special ♡</p></div>
+ </div>
+</section>
+<section id="messages"><h2 class="section-title">A few words for you ♡</h2><p class="sub">مش كل الكلام بيتقال… فيه كلام لازم يتحس، بس الأهم إن ساعات بيكون كفاية إن حد يعرف إنه غالي.</p>
+ <div class="messages">
+  <div class="message"><div class="ico">✧</div><p>وجودك بيخلّي الأيام العادية أحلى…<br>ويمكن إنتِ مش واخدة بالك قد إيه.</p></div>
+  <div class="message"><div class="ico">♡</div><p class="en">You make ordinary days feel a little more extraordinary.</p></div>
+  <div class="message"><div class="ico">❀</div><p>كل سنة وإنتِ بخير…<br>وتفضلي دايمًا بنفس الروح الحلوة اللي بتميزك… يا عجلي المفضل ❤️❤️</p></div>
+ </div>
+</section>
+<section class="final" id="surprise">
+ <div class="letter">Maybe it's just a birthday wish…<br>بس الحقيقة إن في ناس وجودها بيخلّي تفاصيل كتير ألطف. يمكن مش بنقول الكلام ده كل يوم، لكن ده مش معناه إنه مش حقيقي.<br><br>Stay happy, always. ♡</div>
+ <div class="final-copy"><h2>Happy Birthday again, Nada ♡</h2><p>May all your dreams come true…<br>ويا رب السنة الجديدة تكون مليانة راحة وفرحة وحاجات شبه قلبك الحلو.</p><button id="openLetter">With all my heart ♡ →</button></div>
+</section>
+<footer>Made with a little extra care · 18 / 12 ♡<br><span style="display:inline-block;margin-top:8px;color:#f5b1d9;letter-spacing:1px">from bozo to you</span></footer>
+<div class="modal" id="modal"><div class="modal-card"><button class="close" id="close" aria-label="Close">×</button><div style="font-size:35px">💗 ✨ 💗</div><h2>One last thing, Nada…</h2><p>يمكن مش كل الأشخاص بيعرفوا هما مميزين قد إيه عند غيرهم…<br>بس أتمنى تفضلي فاكرة إنك من الناس اللي وجودها بيفرق، وإن ليكي مكانة حلوة ومختلفة.<br><br>كل سنة وإنتِ طيبة يا<br><span class="nada-name">My fav nada for ever 🥰</span></p><div class="script" style="font-size:34px">Always keep shining ♡</div><div class="bozo-signature">Bozo ✨</div></div></div>
+<script>
+const modal=document.getElementById('modal');
+document.getElementById('openLetter').addEventListener('click',()=>modal.classList.add('show'));
+document.getElementById('close').addEventListener('click',()=>modal.classList.remove('show'));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('show')});
+</script>
+</body></html>
